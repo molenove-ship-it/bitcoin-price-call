@@ -9,20 +9,24 @@ no randomness. A built-in gate check refuses to write an entry
 that would fail the competition gate (UTF-8 text, 1-280 chars,
 not only whitespace, naming one specific price for the stated
 hour).
+
+Forecast (revised 2026-12-05 ~10:00 UTC, live BTC ~$44,500):
+the $42,000 wick was bought back, but the bounce stalls under
+$46,000 and $46,329 resistance, so the call is a sideways drift
+to $45,400 by the stated hour, not a run to $50,000.
 """
 
 import os
 
-ENTRY_PRICE = "$46,800"
+ENTRY_PRICE = "$45,400"
 TARGET_HOUR = "21:00 WIB"
 TARGET_DATE = "5 Dec"
 
 ENTRY = (
-    "Bitcoin: $46,800 at 21:00 WIB, 5 Dec. The NSA quantum panic "
-    "drove BTC to a $42,000 wick, but buyers reclaimed $45,500 and "
-    "it holds $44-45k. Devs pledged quantum fixes by January, so "
-    "the panic fades and price grinds to $46,800; Thursday's $715M "
-    "ETF outflow caps a run to $50k."
+    "Bitcoin: $45,400 at 21:00 WIB, 5 Dec. The $42,000 wick was bought "
+    "back, but the bounce stalls under $46,000 and $46,329 resistance; "
+    "with the quantum panic fading yet Thursday's $715M ETF outflow "
+    "still weighing, price drifts sideways to $45,400."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
